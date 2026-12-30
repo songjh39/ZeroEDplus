@@ -1,0 +1,27 @@
+# Credentials and local configuration
+.env
+.env.*
+*.secret
+*.key
+
+# Python and IDE caches
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+
+# Large datasets, model weights, and generated artifacts
+data/
+result/
+*.bin
+*.bin.gz
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Local environments
+.venv/
+venv/
+env/
